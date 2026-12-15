@@ -6,6 +6,14 @@ def add_task(task_name):
     tasks.append(task_name)
     print(f"Đã thêm công việc: '{task_name}'")
 
+def complete_task(task_index):
+    """Đánh dấu công việc tại vị trí task_index là đã hoàn thành."""
+    if 0 <= task_index < len(tasks):
+        tasks[task_index]['completed'] = True
+        print(f"Đã hoàn thành: '{tasks[task_index]['name']}'")
+    else:
+        print(f"Không tìm thấy công việc ở vị trí {task_index}")
+
 def list_tasks():
     """In ra tất cả công việc hiện có, đánh số thứ tự."""
     print("\nDanh sách công việc:")
