@@ -1,1 +1,1 @@
-# todo-listapp
+Một ứng dụng Todo List đơn giản bằng Python
