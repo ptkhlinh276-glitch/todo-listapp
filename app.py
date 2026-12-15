@@ -14,6 +14,14 @@ def complete_task(task_index):
     else:
         print(f"Không tìm thấy công việc ở vị trí {task_index}")
 
+def delete_task(task_index):
+    """Xóa công việc tại vị trí task_index khỏi danh sách."""
+    if 0 <= task_index < len(tasks):
+        removed = tasks.pop(task_index)
+        print(f"Đã xóa công việc: '{removed['name']}'")
+    else:
+        print(f"Không thể xóa: không có công việc ở vị trí {task_index}")
+
 def list_tasks():
     """In ra tất cả công việc hiện có, đánh số thứ tự."""
     print("\nDanh sách công việc:")
